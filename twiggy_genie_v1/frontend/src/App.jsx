@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import "./App.css";
 
-const API = "http://127.0.0.1:8000";
+const API = "https://twiggy-genie-k1no.onrender.com](https://twiggy-genie-k1no.onrender.com";
 
 export default function App() {
   const [token, setToken] = useState("");
