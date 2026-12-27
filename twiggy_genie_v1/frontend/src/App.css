@@ -1,0 +1,30 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #0f172a; color: #f8fafc; }
+.app { max-width: 1200px; margin: 0 auto; padding: 16px; }
+.header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; flex-wrap: wrap; gap: 10px; }
+.header h1 { margin: 0; font-size: 22px; color: #fb923c; }
+.profile-bar { display: flex; gap: 8px; }
+.profile-bar input, .profile-bar select { padding: 6px 10px; border-radius: 6px; border: 1px solid #334155; background: #1e293b; color: #fff; }
+button { padding: 6px 12px; border-radius: 6px; border: none; background: #334155; color: #fff; cursor: pointer; }
+button:hover { background: #475569; }
+button.primary { background: #ea580c; width: 100%; margin-top: 8px; }
+.layout { display: grid; grid-template-columns: 1fr 320px; gap: 16px; }
+.chat-panel, .side-panel { background: #1e293b; border-radius: 10px; padding: 14px; }
+.messages { max-height: 260px; overflow-y: auto; display: flex; flex-direction: column; gap: 8px; margin-bottom: 10px; }
+.msg { padding: 8px 12px; border-radius: 8px; background: #0f172a; }
+.msg.user { align-self: flex-end; background: #2563eb; }
+.msg.error { border: 1px solid #ef4444; background: #450a0a; }
+.msg p { margin: 4px 0 0; font-size: 14px; }
+.tools { display: flex; gap: 4px; flex-wrap: wrap; }
+.tool-badge { font-size: 11px; background: #065f46; padding: 2px 6px; border-radius: 4px; }
+.quick-actions { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 8px; }
+.input-bar { display: flex; gap: 8px; }
+.input-bar input { flex: 1; padding: 8px 12px; border-radius: 6px; border: 1px solid #334155; background: #0f172a; color: #fff; }
+.grid-box { margin-top: 14px; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 8px; }
+.card { background: #0f172a; padding: 10px; border-radius: 8px; cursor: pointer; display: flex; flex-direction: column; gap: 4px; border: 1px solid #334155; }
+.card.unsafe { border-color: #f59e0b; }
+.side-panel ul { list-style: none; padding: 0; margin: 8px 0; }
+.side-panel li { display: flex; justify-content: space-between; font-size: 14px; padding: 4px 0; border-bottom: 1px solid #334155; }
+.box { margin-top: 14px; padding: 10px; background: #0f172a; border-radius: 8px; border: 1px solid #334155; }
+.muted { color: #94a3b8; font-size: 13px; }
